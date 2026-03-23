@@ -1,0 +1,20 @@
+{
+  "name": "scala-cli",
+  "argv": [
+    "C:\\Users\\TiemenTuinstraFinanc\\AppData\\Local\\Coursier\\data\\bin\\.scala-cli.aux.exe",
+    "bsp",
+    "--json-options",
+    "C:\\xampp\\htdocs\\Scala\\.scala-build\\ide-options-v2.json",
+    "--json-launcher-options",
+    "C:\\xampp\\htdocs\\Scala\\.scala-build\\ide-launcher-options.json",
+    "--envs-file",
+    "C:\\xampp\\htdocs\\Scala\\.scala-build\\ide-envs.json",
+    "C:\\xampp\\htdocs\\Scala"
+  ],
+  "version": "1.7.1",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}
